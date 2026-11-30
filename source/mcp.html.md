@@ -57,7 +57,7 @@ Every answer states the period and the number of responses it is based on, so yo
 
 ## Charts and reports
 
-* **Charts in the chat:** the assistant adds a chart when it helps the answer, such as a trend, a store ranking or the main themes, and always in Buenno's style. Clients that can't show Buenno charts draw their own from the same numbers, in Buenno's colours.
+* **Charts in the chat:** ask for a chart, or the assistant adds one when it helps the answer, such as a trend, a store ranking or the main themes. Buenno charts are drawn in Buenno's style; apps that can't show them can draw their own from the same numbers.
 * **Explore a chart without asking again:**
   * hover for each value and the number of answers behind it;
   * switch between NPS, CSAT and the overall score, change the period, or turn the comparison on or off;
@@ -66,7 +66,7 @@ Every answer states the period and the number of responses it is based on, so yo
 
   Charts follow your app's light or dark mode. Every change uses your own Buenno access, as the assistant's questions do.
 * **The full Buenno report inside the chat,** with summary, charts and filters.
-* **Your own reports:** ask for a document, PDF, slides or a dashboard for a period, and the assistant builds it from the complete report data, in Buenno's look.
+* **Your own reports:** ask for a document, PDF, slides or a dashboard for a period, and the assistant builds it from the complete report data. Ask for Buenno's look, or use the **Period report** prompt, and it follows the Buenno report's logo, colours and charts.
 
 Try: *"Make slides of last quarter's results for our management meeting"* or *"Build a dashboard of our NPS by area."*
 
@@ -204,7 +204,7 @@ No. Buenno only receives the tool calls the assistant makes, such as a request f
 
 ## Can it make charts, slides or reports?
 
-Yes. Ask for a chart, the full Buenno report, or a document, PDF, slides or dashboard for a period, and the assistant builds it from your Buenno numbers in Buenno's look.
+Yes. Ask for a chart, the full Buenno report, or a document, PDF, slides or dashboard for a period, and the assistant builds it from your Buenno numbers, in Buenno's look if you ask for it.
 
 ## Do I need technical skills?
 
@@ -268,7 +268,7 @@ No. Once the connector is added, you just ask questions in the chat. The assista
    "name": "Can it make charts, slides or reports?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Ask for a chart, the full Buenno report, or a document, PDF, slides or dashboard for a period, and the assistant builds it from your Buenno numbers in Buenno's look."
+    "text": "Yes. Ask for a chart, the full Buenno report, or a document, PDF, slides or dashboard for a period, and the assistant builds it from your Buenno numbers, in Buenno's look if you ask for it."
    }
   },
   {
