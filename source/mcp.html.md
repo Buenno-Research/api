@@ -81,7 +81,7 @@ Try: *"Make slides of last quarter's results for our management meeting"* or *"B
 ## Connect in Claude
 
 1. In Claude, open **Settings → Connectors**.
-2. Choose **Add custom connector**, name it Buenno and enter the connector URL `https://webreport.buenno.fi/mcp`.
+2. Find **Buenno** in the connector directory and choose it. Or choose **Add custom connector**, name it Buenno and enter the connector URL `https://webreport.buenno.fi/mcp`.
 3. Click **Connect**. The Buenno sign-in page opens: sign in with your Buenno login, choose which surveys Claude may see, and allow access.
 4. Start a new chat and ask a question about your customer feedback.
 
