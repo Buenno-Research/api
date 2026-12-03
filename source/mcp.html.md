@@ -1,11 +1,11 @@
 ---
-title: "Buenno MCP: connect Claude and ChatGPT to your customer feedback"
+title: "Buenno MCP: connect Claude, ChatGPT and Copilot to your customer feedback"
 
 meta:
   - name: description
     content: Connect your AI client, such as Claude, to Buenno and ask about your customer feedback in plain language. NPS, CSAT, trends, stores, customer comments, themes and reports, read-only and with your own Buenno login.
   - property: og:title
-    content: "Buenno MCP: connect Claude and ChatGPT to your customer feedback"
+    content: "Buenno MCP: connect Claude, ChatGPT and Copilot to your customer feedback"
   - property: og:description
     content: Connect your AI client, such as Claude, to Buenno and ask about your customer feedback in plain language. NPS, CSAT, trends, stores, customer comments, themes and reports, read-only and with your own Buenno login.
   - property: og:type
@@ -96,9 +96,20 @@ On some plans, an owner or admin may need to add the connector for the organisat
 
 On some plans, an admin needs to allow custom apps first, or turn on developer mode.
 
+## Connect in Microsoft Copilot
+
+Buenno works in Microsoft Copilot through Copilot Studio and Microsoft 365 Copilot agents that can add an MCP server.
+
+1. In Copilot Studio, open your agent and add a tool of the type **Model Context Protocol** (MCP).
+2. Name it Buenno, enter the server URL `https://webreport.buenno.fi/mcp` and choose **OAuth 2.0** with dynamic discovery as the authentication.
+3. Create the connection. The Buenno sign-in page opens: sign in with your Buenno login, choose which surveys Copilot may see, and allow access.
+4. Ask the agent a question about your customer feedback.
+
+Your Microsoft admin may need to allow MCP tools or custom connectors first. Copilot doesn't show Buenno's interactive charts or the report view: it answers with text and tables, or draws its own charts from the same numbers.
+
 ## Staying signed in
 
-The connector keeps you signed in in the background, as long as your Buenno login is allowed to. When the sign-in expires, or when your Buenno password or access changes, your AI client asks you to connect again.
+The connector keeps you signed in in the background for up to 30 days. When the sign-in expires, or when your Buenno password or access changes, your AI client asks you to connect again.
 
 To disconnect, use **Connected apps** in Buenno (below), or remove the connector in your AI client's settings.
 
@@ -120,13 +131,13 @@ Organisation admins manage AI apps in the **Control Center → AI assistants**. 
 * **Surveys open to AI apps.** Close a survey to keep it away from every AI app, for example an employee survey. **New surveys are open to AI apps** decides for surveys created later.
 * **What AI apps may read.** Scores, trends and rankings are always included. Open comments and themes, and individual answers, can each be switched off.
 * **Who may connect.** Limit connecting to certain roles. No role ticked means every role may connect.
-* **Which AI apps.** Allow only apps that prove where they come from, such as Claude and ChatGPT, or any app that supports Buenno sign-in. Apps that registered themselves lose access at once when you switch to the first option.
+* **Which AI apps.** Allow only apps that prove where they come from, or any app that supports Buenno sign-in. An app proves it when Buenno can see that its sign-in only reaches a known platform: Claude, ChatGPT or Microsoft Copilot. Other apps, such as tools running on someone's own computer, lose access at once when you switch to the first option.
 
 These settings only narrow access. A person never sees more than their own access in the Buenno report allows.
 
 ## Connections
 
-The **Connections** tab shows who in your organisation has connected which AI app, how many of your surveys each connection can read, when it was last used and how many questions it asked about your surveys in the last 30 days. Admins see usage, not the questions themselves.
+The **Connections** tab shows who in your organisation has connected which AI app (verified apps are marked with their platform, such as Claude or Microsoft Copilot), how many of your surveys each connection can read, when it was last used and how many questions it asked about your surveys in the last 30 days. Admins see usage, not the questions themselves.
 
 **Disconnect** ends one person's app; **Disconnect all** ends every AI app of everyone listed. A disconnect ends the app in every Buenno organisation the person belongs to. They can connect again at any time.
 
@@ -180,11 +191,11 @@ A number differs from the Buenno report | Check that the period, survey and stor
 
 ## What is Buenno MCP?
 
-Buenno MCP connects AI assistants such as Claude and ChatGPT to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report.
+Buenno MCP connects AI assistants such as Claude, ChatGPT and Microsoft Copilot to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report.
 
-## Can I use Buenno MCP with ChatGPT?
+## Can I use Buenno MCP with ChatGPT or Microsoft Copilot?
 
-Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude and ChatGPT.
+Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude, ChatGPT and Microsoft Copilot (Copilot Studio). Interactive charts and the report view appear in clients that support them, such as Claude; others answer with text and tables.
 
 ## Does Buenno MCP change my data?
 
@@ -220,15 +231,15 @@ No. Once the connector is added, you just ask questions in the chat. The assista
    "name": "What is Buenno MCP?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Buenno MCP connects AI assistants such as Claude and ChatGPT to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report."
+    "text": "Buenno MCP connects AI assistants such as Claude, ChatGPT and Microsoft Copilot to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report."
    }
   },
   {
    "@type": "Question",
-   "name": "Can I use Buenno MCP with ChatGPT?",
+   "name": "Can I use Buenno MCP with ChatGPT or Microsoft Copilot?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude and ChatGPT."
+    "text": "Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude, ChatGPT and Microsoft Copilot (Copilot Studio). Interactive charts and the report view appear in clients that support them, such as Claude; others answer with text and tables."
    }
   },
   {
