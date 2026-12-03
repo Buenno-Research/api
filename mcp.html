@@ -11,7 +11,7 @@
         >
       <meta
         property="og:title"
-        content="Buenno MCP: connect Claude and ChatGPT to your customer feedback"
+        content="Buenno MCP: connect Claude, ChatGPT and Copilot to your customer feedback"
         >
       <meta
         property="og:description"
@@ -29,7 +29,7 @@
         name="twitter:card"
         content="summary"
         >
-  <title>Buenno MCP: connect Claude and ChatGPT to your customer feedback</title>
+  <title>Buenno MCP: connect Claude, ChatGPT and Copilot to your customer feedback</title>
 
   <style media="screen">
     .highlight table td { padding: 5px; }
@@ -380,6 +380,9 @@
                 <a href="#connect-in-chatgpt" class="toc-h2 toc-link" data-title="Connect in ChatGPT">Connect in ChatGPT</a>
               </li>
               <li>
+                <a href="#connect-in-microsoft-copilot" class="toc-h2 toc-link" data-title="Connect in Microsoft Copilot">Connect in Microsoft Copilot</a>
+              </li>
+              <li>
                 <a href="#staying-signed-in" class="toc-h2 toc-link" data-title="Staying signed in">Staying signed in</a>
               </li>
               <li>
@@ -414,7 +417,7 @@
                 <a href="#what-is-buenno-mcp" class="toc-h2 toc-link" data-title="What is Buenno MCP?">What is Buenno MCP?</a>
               </li>
               <li>
-                <a href="#can-i-use-buenno-mcp-with-chatgpt" class="toc-h2 toc-link" data-title="Can I use Buenno MCP with ChatGPT?">Can I use Buenno MCP with ChatGPT?</a>
+                <a href="#can-i-use-buenno-mcp-with-chatgpt-or-microsoft-copilot" class="toc-h2 toc-link" data-title="Can I use Buenno MCP with ChatGPT or Microsoft Copilot?">Can I use Buenno MCP with ChatGPT or Microsoft Copilot?</a>
               </li>
               <li>
                 <a href="#does-buenno-mcp-change-my-data" class="toc-h2 toc-link" data-title="Does Buenno MCP change my data?">Does Buenno MCP change my data?</a>
@@ -519,8 +522,19 @@
 </ol>
 
 <p>On some plans, an admin needs to allow custom apps first, or turn on developer mode.</p>
+<h2 id='connect-in-microsoft-copilot'>Connect in Microsoft Copilot</h2>
+<p>Buenno works in Microsoft Copilot through Copilot Studio and Microsoft 365 Copilot agents that can add an MCP server.</p>
+
+<ol>
+<li>In Copilot Studio, open your agent and add a tool of the type <strong>Model Context Protocol</strong> (MCP).</li>
+<li>Name it Buenno, enter the server URL <code>https://webreport.buenno.fi/mcp</code> and choose <strong>OAuth 2.0</strong> with dynamic discovery as the authentication.</li>
+<li>Create the connection. The Buenno sign-in page opens: sign in with your Buenno login, choose which surveys Copilot may see, and allow access.</li>
+<li>Ask the agent a question about your customer feedback.</li>
+</ol>
+
+<p>Your Microsoft admin may need to allow MCP tools or custom connectors first. Copilot doesn&#39;t show Buenno&#39;s interactive charts or the report view: it answers with text and tables, or draws its own charts from the same numbers.</p>
 <h2 id='staying-signed-in'>Staying signed in</h2>
-<p>The connector keeps you signed in in the background, as long as your Buenno login is allowed to. When the sign-in expires, or when your Buenno password or access changes, your AI client asks you to connect again.</p>
+<p>The connector keeps you signed in in the background for up to 30 days. When the sign-in expires, or when your Buenno password or access changes, your AI client asks you to connect again.</p>
 
 <p>To disconnect, use <strong>Connected apps</strong> in Buenno (below), or remove the connector in your AI client&#39;s settings.</p>
 <h2 id='choose-what-each-app-sees'>Choose what each app sees</h2>
@@ -537,12 +551,12 @@
 <li><strong>Surveys open to AI apps.</strong> Close a survey to keep it away from every AI app, for example an employee survey. <strong>New surveys are open to AI apps</strong> decides for surveys created later.</li>
 <li><strong>What AI apps may read.</strong> Scores, trends and rankings are always included. Open comments and themes, and individual answers, can each be switched off.</li>
 <li><strong>Who may connect.</strong> Limit connecting to certain roles. No role ticked means every role may connect.</li>
-<li><strong>Which AI apps.</strong> Allow only apps that prove where they come from, such as Claude and ChatGPT, or any app that supports Buenno sign-in. Apps that registered themselves lose access at once when you switch to the first option.</li>
+<li><strong>Which AI apps.</strong> Allow only apps that prove where they come from, or any app that supports Buenno sign-in. An app proves it when Buenno can see that its sign-in only reaches a known platform: Claude, ChatGPT or Microsoft Copilot. Other apps, such as tools running on someone&#39;s own computer, lose access at once when you switch to the first option.</li>
 </ul>
 
 <p>These settings only narrow access. A person never sees more than their own access in the Buenno report allows.</p>
 <h2 id='connections'>Connections</h2>
-<p>The <strong>Connections</strong> tab shows who in your organisation has connected which AI app, how many of your surveys each connection can read, when it was last used and how many questions it asked about your surveys in the last 30 days. Admins see usage, not the questions themselves.</p>
+<p>The <strong>Connections</strong> tab shows who in your organisation has connected which AI app (verified apps are marked with their platform, such as Claude or Microsoft Copilot), how many of your surveys each connection can read, when it was last used and how many questions it asked about your surveys in the last 30 days. Admins see usage, not the questions themselves.</p>
 
 <p><strong>Disconnect</strong> ends one person&#39;s app; <strong>Disconnect all</strong> ends every AI app of everyone listed. A disconnect ends the app in every Buenno organisation the person belongs to. They can connect again at any time.</p>
 <h1 id='tools'>Tools</h1>
@@ -667,9 +681,9 @@
 </tr>
 </tbody></table>
 <h1 id='faq'>FAQ</h1><h2 id='what-is-buenno-mcp'>What is Buenno MCP?</h2>
-<p>Buenno MCP connects AI assistants such as Claude and ChatGPT to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report.</p>
-<h2 id='can-i-use-buenno-mcp-with-chatgpt'>Can I use Buenno MCP with ChatGPT?</h2>
-<p>Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude and ChatGPT.</p>
+<p>Buenno MCP connects AI assistants such as Claude, ChatGPT and Microsoft Copilot to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report.</p>
+<h2 id='can-i-use-buenno-mcp-with-chatgpt-or-microsoft-copilot'>Can I use Buenno MCP with ChatGPT or Microsoft Copilot?</h2>
+<p>Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude, ChatGPT and Microsoft Copilot (Copilot Studio). Interactive charts and the report view appear in clients that support them, such as Claude; others answer with text and tables.</p>
 <h2 id='does-buenno-mcp-change-my-data'>Does Buenno MCP change my data?</h2>
 <p>No. Buenno MCP is read-only. It never changes your Buenno data.</p>
 <h2 id='who-can-see-what'>Who can see what?</h2>
@@ -693,15 +707,15 @@
    "name": "What is Buenno MCP?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Buenno MCP connects AI assistants such as Claude and ChatGPT to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report."
+    "text": "Buenno MCP connects AI assistants such as Claude, ChatGPT and Microsoft Copilot to Buenno, so you can ask about your customer feedback in plain language: NPS, CSAT, trends, stores, customer comments and themes. Answers are based on the same numbers as your Buenno report."
    }
   },
   {
    "@type": "Question",
-   "name": "Can I use Buenno MCP with ChatGPT?",
+   "name": "Can I use Buenno MCP with ChatGPT or Microsoft Copilot?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude and ChatGPT."
+    "text": "Yes. Buenno MCP works with AI clients that support remote MCP connectors with OAuth sign-in, such as Claude, ChatGPT and Microsoft Copilot (Copilot Studio). Interactive charts and the report view appear in clients that support them, such as Claude; others answer with text and tables."
    }
   },
   {
