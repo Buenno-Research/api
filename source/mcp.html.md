@@ -151,7 +151,7 @@ List surveys | The customer feedback surveys you can report on and the metrics a
 Find stores and areas | The stores, areas and countries you can see in a survey.
 Score overview | Headline NPS, CSAT or overall score for a period, with the number of responses and the change from an earlier period.
 Score trend | NPS, CSAT or overall score month by month or week by week.
-Scores by store, area and more | Ranks stores, areas, countries, sellers, product categories or weekdays by score.
+Scores by store, area and more | Ranks stores, areas, countries, product categories or weekdays by score.
 Question scores | Average score per survey question, for the whole chain or per store.
 Answer distribution | How often each answer option was chosen.
 Response rate | Responses compared with invitations sent.
